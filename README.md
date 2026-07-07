@@ -1,4 +1,8 @@
 # Patient Management System
+​Youtube
+
+https://youtube.com/shorts/aFIIYumboKE?si=BQSN_aCFMpxbHsWp
+
 
 This project is a simple console application written in Java. It was created to demonstrate the use of data structures in a realistic hospital scenario. The system is divided into two main parts. The first part manages the patient waiting room. The second part manages patient history records.
 A Queue was selected for the waiting room because patients are normally served in the order they arrive. This follows the FIFO principle, which means First In, First Out. The first patient who enters the queue is the first patient to be served. This behaviour matches how most hospitals organize non-emergency patients.
